@@ -1,14 +1,29 @@
 <div align="center">
-  <img src="assets/icon.png" width="96" alt="Tick Icon" />
+  <img src="assets/icon-rounded.png" width="96" alt="Tick Icon" />
   <h1>Tick</h1>
   <p><strong>Clean, zero-flicker Lock Screen clock customizer for iOS 12+ with iOS 26-style live on-screen editing and wallpaper blur.</strong></p>
   <p><code>v1.0.0</code> &nbsp;·&nbsp; <code>iOS 12.0–14.x</code> &nbsp;·&nbsp; <code>arm64 (rootful)</code> &nbsp;·&nbsp; <code>Free</code></p>
   <p>
     <a href="https://tenchiift.github.io/">Add Repo (Free)</a> &nbsp;·&nbsp;
     <a href="https://tenchiift.github.io/depictions/tick.html">Depiction</a> &nbsp;·&nbsp;
+    <a href="assets/showcase.mp4">Demo Video (MP4)</a> &nbsp;·&nbsp;
     <a href="mailto:akmalizzat160@gmail.com">Support</a>
   </p>
 </div>
+
+<div align="center">
+  <img src="assets/showcase.gif" width="320" alt="Tick Live Editor Demo" />
+</div>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="poster/01-hero.jpg" alt="Tick — Big Time. Zero Flicker." /></td>
+    <td align="center" width="33%"><img src="poster/02-editor.jpg" alt="Tick — Edit Live Without Respring." /></td>
+    <td align="center" width="33%"><img src="poster/03-drag-pip.jpg" alt="Tick — Resize & Tuck Away." /></td>
+  </tr>
+</table>
 
 ## Install (Free)
 
@@ -37,10 +52,14 @@ https://tenchiift.github.io/
 
 ## Compatibility
 
-- Tested on **iPhone 5s — iOS 12.5.8** (`arm64`, rootful `iphoneos-arm`)
+- Tested on **iPhone 5s — iOS 12.5.8** (supports iOS 12.0–14.x, `arm64`, rootful `iphoneos-arm`)
 - Depends on `mobilesubstrate` / `ellekit`, `preferenceloader`, `firmware (>= 12.0)`
 - Optimized for legacy A7 / 1GB RAM devices (early-return dirty checks, cached legibility settings, cached date strings, lazy font loading).
 
 ## Settings
 
 Configure everything live without respringing under **Settings → Tick**.
+
+---
+
+<p align="center">© 2026 <strong>tenchiift</strong>. All rights reserved.</p>
